@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouad Abbar | Data Analyst & AI Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">M<span class="accent">.</span>A</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#professional-projects">Professional</a></li>
+                <li><a href="#projects">Personal</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Available for opportunities</div>
+            <h1 class="hero-name">
+                <span class="hero-greeting">Hello, I'm</span>
+                <span class="hero-first">Mouad</span>
+                <span class="hero-last">Abbar<span class="accent">.</span></span>
+            </h1>
+            <div class="hero-title-wrapper">
+                <span class="hero-title-static">I'm a </span>
+                <span class="hero-title-dynamic" id="typingText"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-description">
+                AI and Data Specialist with strong experience in Data Engineering,
+                Business Intelligence, and AI-driven automation. Currently working
+                with executive management at <strong>Stellantis</strong> to design, deploy,
+                and maintain AI-powered solutions.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Get in Touch</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#experience" class="btn btn-secondary">
+                    <span>View My Work</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="4">0</span><span class="accent">+</span>
+                    <span class="stat-label">Professional Roles</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="10">0</span><span class="accent">+</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="2">0</span>
+                    <span class="stat-label">Degrees</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-image-wrapper">
+                <div class="hero-image-ring"></div>
+                <img src="assets/CV.jpeg" alt="Mouad Abbar" class="hero-profile-img">
+            </div>
+            <!-- Floating tech badges -->
+            <div class="floating-badge badge-1">Python</div>
+            <div class="floating-badge badge-2">AI/ML</div>
+            <div class="floating-badge badge-3">SQL</div>
+            <div class="floating-badge badge-4">Azure</div>
+            <div class="floating-badge badge-5">LLMs</div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 — About</span>
+                <h2 class="section-title">Turning Data into<br><span class="accent">Intelligent Solutions</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-lead">
+                        I am an AI and Data Specialist based in <strong>Salé, Morocco</strong>, with a strong foundation
+                        in computer science and mathematics. My expertise spans the full data lifecycle — from
+                        engineering robust pipelines to deploying intelligent AI systems.
+                    </p>
+                    <p>
+                        At <strong>Stellantis</strong>, I collaborate directly with executive management to automate
+                        data preparation, reporting workflows, and operational procedures using AI and machine learning.
+                        I design AI-powered data pipelines, develop enhanced Power BI dashboards with NLP-based insights,
+                        and integrate Large Language Models for business automation.
+                    </p>
+                    <p>
+                        My background combines an <strong>Engineering Degree in Computer Science</strong> from ISGA Rabat
+                        with a <strong>Bachelor's in Mathematics</strong> from ENS Rabat — giving me both the
+                        engineering rigor and mathematical depth needed for complex AI systems.
+                    </p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>Data Engineering</h3>
+                        <p>Building scalable pipelines with Airflow, Kafka, Spark, and cloud-native tools</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+                        </div>
+                        <h3>AI & Machine Learning</h3>
+                        <p>Deploying production ML models, NLP systems, and LLM-powered automation</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                        </div>
+                        <h3>Business Intelligence</h3>
+                        <p>Creating AI-enhanced dashboards and analytics that drive executive decisions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 — Experience</span>
+                <h2 class="section-title">Professional<br><span class="accent">Journey</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker current">
+                        <div class="pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <span class="timeline-date">April 2025 — Present</span>
+                                <h3 class="timeline-title">Data Analyst & AI Engineer</h3>
+                                <span class="timeline-company">Stellantis — Data & Analytics Department</span>
+                            </div>
+                            <span class="timeline-badge current-badge">Current</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Collaborate directly with executive management and business entities to automate data preparation, reporting workflows, and operational procedures using AI and machine learning.</li>
+                            <li>Design and deploy AI-powered data pipelines using Python, SQL, Azure Data Lake, and Snowflake.</li>
+                            <li>Develop Power BI dashboards enhanced with AI agents, NLP-based insights, and automated anomaly detection.</li>
+                            <li>Integrate Large Language Models (LLMs) to automate data summarization and business documentation.</li>
+                            <li>Ensure data governance, security, and compliance across cloud analytics platforms.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Python</span><span>SQL</span><span>Azure</span><span>Snowflake</span><span>Power BI</span><span>LLMs</span><span>NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <span class="timeline-date">January 2025 — April 2025</span>
+                                <h3 class="timeline-title">AI/ML Engineer Intern — Research & Prototyping</h3>
+                                <span class="timeline-company">Isicod</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Built an end-to-end multilingual AI system using PyTorch and Hugging Face Transformers.</li>
+                            <li>Implemented NLP pipelines and fine-tuned deep learning models for multilingual and multimodal processing.</li>
+                            <li>Designed modular APIs to integrate AI models into latency-sensitive applications.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>PyTorch</span><span>Hugging Face</span><span>NLP</span><span>Deep Learning</span><span>API Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <span class="timeline-date">June 2024 — September 2024</span>
+                                <h3 class="timeline-title">Database Architect Intern — Student Project</h3>
+                                <span class="timeline-company">RecupFacile</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Designed optimized relational database schemas with strong referential integrity.</li>
+                            <li>Applied SQL indexing and query optimization techniques to reduce query latency.</li>
+                            <li>Automated backend data workflows for real-time updates and usage analytics.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>SQL</span><span>Database Design</span><span>Query Optimization</span><span>Backend</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <span class="timeline-date">June 2023 — August 2023</span>
+                                <h3 class="timeline-title">Data Engineer Intern</h3>
+                                <span class="timeline-company">Tanger Alliance — Tanger Med Port</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Developed data ingestion pipelines from multiple enterprise systems using Python and SQL.</li>
+                            <li>Performed data cleaning, transformation, and optimization for analytics and BI reporting.</li>
+                            <li>Integrated Power BI dashboards with backend data layers to support operational decision-making.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Python</span><span>SQL</span><span>ETL</span><span>Power BI</span><span>Data Pipelines</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section class="section professional-projects" id="professional-projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 — Professional Experience</span>
+                <h2 class="section-title">Enterprise <br><span class="accent">AI & Data</span></h2>
+                <p class="section-subtitle">Confidential, high-impact enterprise projects engineered for global scale, emphasizing robust architecture, AI-driven development, and cost optimization.</p>
+            </div>
+            
+            <div class="pro-projects-grid">
+                
+                <!-- Pro Project 1: Data Warehouse -->
+                <div class="pro-card" data-aos>
+                    <div class="pro-card-content">
+                        <div class="pro-card-header">
+                            <span class="pro-badge">Data Engineering</span>
+                            <span class="pro-date">African Technical Center</span>
+                        </div>
+                        <h3 class="pro-title">MEA Regional Data Warehouse & Automated BI</h3>
+                        <p class="pro-desc">
+                            Architected and deployed a fully automated Enterprise Data Warehouse taking raw source data directly through Power Query ETL into a central repository, visualizing it via Power BI.
+                        </p>
+                        <div class="pro-highlights">
+                            <div class="pro-highlight">
+                                <strong>Role:</strong> Solo Engineer leveraging AI Agents
+                            </div>
+                            <div class="pro-highlight">
+                                <strong>Impact:</strong> 100% adoption by ATC management; deployed across Middle East & Africa.
+                            </div>
+                        </div>
+                        <div class="project-tags">
+                            <span>Power BI</span><span>Power Automate</span><span>Power Query</span><span>ETL</span><span>Data Warehouse</span>
+                        </div>
+                    </div>
+                    <div class="pro-card-visual" id="viz-dw">
+                        <img src="assets/diagram-dw.svg" alt="Data Warehouse Architecture Diagram">
+                    </div>
+                </div>
+
+                <!-- Pro Project 2: Databricks RAG -->
+                <div class="pro-card" data-aos>
+                    <div class="pro-card-content">
+                        <div class="pro-card-header">
+                            <span class="pro-badge">Enterprise LLM</span>
+                            <span class="pro-date">Internal R&D</span>
+                        </div>
+                        <h3 class="pro-title">Databricks RAG Chatbot for ATC Directors</h3>
+                        <p class="pro-desc">
+                            Built an enterprise-grade Retrieval-Augmented Generation pipeline inside Databricks to ingest unstructured management documents (Word, Excel, PDFs) into a LangChain vector store.
+                        </p>
+                        <div class="pro-highlights">
+                            <div class="pro-highlight">
+                                <strong>Optimization:</strong> Evaluated frontier models but strategically deployed self-hosted LLaMA to drastically reduce inference costs with zero privacy leaks.
+                            </div>
+                            <div class="pro-highlight">
+                                <strong>Complexity:</strong> Handled messy, multi-format enterprise data ingestion.
+                            </div>
+                        </div>
+                        <div class="project-tags">
+                            <span>Databricks</span><span>LangChain</span><span>LLaMA</span><span>RAG</span><span>Cost Optimization</span>
+                        </div>
+                    </div>
+                    <div class="pro-card-visual" id="viz-rag">
+                        <img src="assets/diagram-rag.svg" alt="Databricks RAG Architecture Diagram">
+                    </div>
+                </div>
+
+                <!-- Pro Project 3: ISICOD -->
+                <div class="pro-card" data-aos>
+                    <div class="pro-card-content">
+                        <div class="pro-card-header">
+                            <span class="pro-badge">Deep Learning Pipeline</span>
+                            <span class="pro-date">Isicod</span>
+                        </div>
+                        <h3 class="pro-title">Speech-to-Sign Language AI Pipeline</h3>
+                        <p class="pro-desc">
+                            Engineered an end-to-end multilingual AI pipeline capable of processing natural speech in various accents and translating it directly into accurate sign language.
+                        </p>
+                        <div class="pro-highlights">
+                            <div class="pro-highlight">
+                                <strong>Architecture:</strong> Complex multi-stage pipeline (ASR → NMT → 3D Animation Synthesis).
+                            </div>
+                            <div class="pro-highlight">
+                                <strong>Impact:</strong> Breaking accessibility barriers across multiple spoken and signed languages.
+                            </div>
+                        </div>
+                        <div class="project-tags">
+                            <span>Speech Recognition</span><span>NLP</span><span>PyTorch</span><span>Sign Generation</span><span>Multilingual</span>
+                        </div>
+                    </div>
+                    <div class="pro-card-visual" id="viz-isicod">
+                        <img src="assets/diagram-isicod.svg" alt="ISICOD Speech to Sign AI Pipeline Diagram">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 — Personal Projects</span>
+                <h2 class="section-title">Personal<br><span class="accent">Projects</span></h2>
+                <p class="section-subtitle">AI & ML projects I've built to explore cutting-edge techniques and solve real-world problems.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: Q&A Bot -->
+                <div class="project-card" data-aos>
+                    <div class="project-card-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        </div>
+                        <span class="project-badge">NLP / RAG</span>
+                    </div>
+
+                    <!-- Mini Preview -->
+                    <div class="project-preview" id="qaPreview">
+                        <div class="preview-topbar">
+                            <div class="preview-dots"><span></span><span></span><span></span></div>
+                            <span class="preview-title">AutoDoc AI</span>
+                            <span class="preview-status">● Live</span>
+                        </div>
+                        <div class="preview-body preview-chat">
+                            <div class="mini-msg mini-bot">
+                                <div class="mini-avatar">🤖</div>
+                                <div class="mini-bubble">Welcome! Ask me about vehicle specs, maintenance, or diagnostics.</div>
+                            </div>
+                            <div class="mini-msg mini-user">
+                                <div class="mini-bubble mini-bubble-user">Oil change interval for Peugeot 3008?</div>
+                            </div>
+                            <div class="mini-msg mini-bot" id="qaBotReply">
+                                <div class="mini-avatar">🤖</div>
+                                <div class="mini-bubble">
+                                    <strong>Every 20,000 km or 12 months</strong><br>
+                                    Oil: Total Quartz 0W-30 • 4.2L capacity
+                                    <div class="mini-sources">
+                                        <span class="mini-source">📄 Service Manual 95.2%</span>
+                                        <span class="mini-source">📄 Engine Specs 88.7%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="project-title">Domain-Specific Q&A Bot</h3>
+                    <p class="project-description">
+                        Fine-tuned a pretrained LLM with Retrieval-Augmented Generation (RAG) to answer domain-specific questions from automotive technical documentation and product FAQs, reducing manual lookup time significantly.
+                    </p>
+                    <div class="project-company-ref">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <span>Industry Impact: DoorDash reduced resolution time by 28.6% using similar chatbots</span>
+                    </div>
+                    <ul class="project-bullets">
+                        <li>Fine-tuned DistilBERT on 10K+ domain-specific Q&A pairs using HuggingFace Transformers, achieving 92% accuracy on the test set</li>
+                        <li>Implemented RAG pipeline with FAISS vector store and sentence-transformers for context-aware retrieval over technical documents</li>
+                        <li>Deployed as a REST API with FastAPI, enabling real-time query responses under 300ms latency</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>DistilBERT</span><span>RAG</span><span>FAISS</span><span>HuggingFace</span><span>FastAPI</span><span>Python</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="projects/qa-bot/index.html" class="project-demo-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            <span>Live Demo</span>
+                        </a>
+                        <a href="projects/qa-bot/screenshot.png" class="project-screenshot-btn" target="_blank">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                            <span>Screenshot</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Contract Analysis AI -->
+                <div class="project-card" data-aos>
+                    <div class="project-card-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        </div>
+                        <span class="project-badge">LLM / LoRA</span>
+                    </div>
+
+                    <!-- Mini Preview -->
+                    <div class="project-preview" id="contractPreview">
+                        <div class="preview-topbar">
+                            <div class="preview-dots"><span></span><span></span><span></span></div>
+                            <span class="preview-title">ContractLens AI</span>
+                            <span class="preview-status status-purple">◆ LLaMA-7B</span>
+                        </div>
+                        <div class="preview-body preview-contract">
+                            <div class="mini-contract-header">
+                                <span class="mini-contract-name">Brake System Supply — €4.2M</span>
+                                <span class="mini-analyze-badge">✓ Analyzed</span>
+                            </div>
+                            <div class="mini-clause mini-clause-medium">
+                                <span class="mini-clause-label">Payment Terms</span>
+                                <span class="mini-clause-val">Net 60 days</span>
+                            </div>
+                            <div class="mini-clause mini-clause-high">
+                                <span class="mini-clause-label">Liability Cap</span>
+                                <span class="mini-clause-val">150% annual (€6.3M)</span>
+                            </div>
+                            <div class="mini-clause mini-clause-low">
+                                <span class="mini-clause-label">Quality</span>
+                                <span class="mini-clause-val">IATF 16949 · 50 PPM</span>
+                            </div>
+                            <div class="mini-risk-bar">
+                                <span class="mini-risk-label">Risk: 58% Medium</span>
+                                <div class="mini-risk-track"><div class="mini-risk-fill" style="width:58%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="project-title">Contract Analysis AI</h3>
+                    <p class="project-description">
+                        Fine-tuned a large language model on legal and procurement text to automatically summarize supplier contracts and extract key clauses, optimized for automotive industry procurement workflows.
+                    </p>
+                    <div class="project-company-ref">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <span>Industry Impact: Autonomous vehicle firms cut contract review time by 84%</span>
+                    </div>
+                    <ul class="project-bullets">
+                        <li>Fine-tuned LLaMA-7B on 5,000+ legal documents using LoRA (r=64), reducing contract analysis time by 40%</li>
+                        <li>Built clause extraction pipeline identifying payment terms, liability, and termination conditions with 91% precision</li>
+                        <li>Integrated summarization output into a Streamlit dashboard for procurement team review and approval workflows</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>LLaMA-7B</span><span>LoRA</span><span>PEFT</span><span>Streamlit</span><span>NLP</span><span>Python</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="projects/contract-ai/index.html" class="project-demo-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            <span>Live Demo</span>
+                        </a>
+                        <a href="projects/contract-ai/screenshot.png" class="project-screenshot-btn" target="_blank">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                            <span>Screenshot</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 — Skills</span>
+                <h2 class="section-title">Technical<br><span class="accent">Arsenal</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos>
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">SQL</span><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Java</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">R</span><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill" data-width="68"></div></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos>
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 0-4 4c0 2 2 3 2 6h4c0-3 2-4 2-6a4 4 0 0 0-4-4z"/><path d="M10 18h4"/><path d="M10 22h4"/></svg>
+                        </div>
+                        <h3>ML & AI</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">TensorFlow</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">PyTorch</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Scikit-learn</span><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">LLMs & Gen AI</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Hugging Face</span><div class="skill-bar"><div class="skill-fill" data-width="87"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">LangChain</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos>
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        </div>
+                        <h3>Data Engineering</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">Apache Airflow</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Apache Kafka</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Apache Spark</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">ETL / Kimball</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Databricks</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos>
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                        </div>
+                        <h3>Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">Microsoft Azure</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Snowflake</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Docker</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Power BI</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Power Automate</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Power Query</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos>
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                        </div>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">PostgreSQL</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">MySQL</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">NoSQL</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos>
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        </div>
+                        <h3>NLP</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">spaCy</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">NLTK</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">Transformers</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span class="skill-name">FAISS / Vector Search</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06 — Education</span>
+                <h2 class="section-title">Academic<br><span class="accent">Background</span></h2>
+            </div>
+            <div class="education-grid">
+                <div class="edu-card" data-aos>
+                    <div class="edu-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+                    </div>
+                    <div class="edu-content">
+                        <span class="edu-degree">Engineering Degree</span>
+                        <h3>Computer Science</h3>
+                        <span class="edu-school">ISGA Rabat</span>
+                    </div>
+                </div>
+                <div class="edu-card" data-aos>
+                    <div class="edu-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+                    </div>
+                    <div class="edu-content">
+                        <span class="edu-degree">Bachelor's Degree</span>
+                        <h3>Mathematics</h3>
+                        <span class="edu-school">ENS Rabat</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06 — Contact</span>
+                <h2 class="section-title">Let's Work<br><span class="accent">Together</span></h2>
+                <p class="section-subtitle">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="mailto:mrmouadabbar@gmail.com" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-card-label">Email</span>
+                            <span class="contact-card-value">mrmouadabbar@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="tel:+2120689798902" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-card-label">Phone</span>
+                            <span class="contact-card-value">+212 0689798902</span>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/mouad-abbar" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-card-label">LinkedIn</span>
+                            <span class="contact-card-value">mouad-abbar</span>
+                        </div>
+                    </a>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-card-label">Location</span>
+                            <span class="contact-card-value">Salé, Morocco</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <span class="footer-logo">Mouad Abbar<span class="accent">.</span></span>
+                <p>Data Analyst & AI Engineer</p>
+                <div class="footer-links">
+                    <a href="mailto:mrmouadabbar@gmail.com" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/mouad-abbar" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </div>
+                <span class="footer-copy">&copy; 2025 Mouad Abbar. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

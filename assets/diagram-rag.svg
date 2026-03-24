@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" height="100%">
+    <defs>
+        <linearGradient id="gradRAG" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#7e22ce;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="gradNode" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#334155;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    </pattern>
+    <rect width="600" height="300" fill="url(#grid)" />
+
+    <!-- Databricks Container Backdrop -->
+    <rect x="30" y="40" width="540" height="220" rx="12" fill="transparent" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.6"/>
+    <text x="50" y="65" fill="#a855f7" font-family="monospace" font-size="12" font-weight="bold">DATABRICKS ENVIRONMENT</text>
+
+    <!-- Document Sources -->
+    <g transform="translate(60, 110)">
+        <rect x="0" y="0" width="40" height="50" rx="4" fill="#2563eb" opacity="0.8"/>
+        <text x="20" y="30" fill="white" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">W</text>
+        
+        <rect x="15" y="15" width="40" height="50" rx="4" fill="#16a34a" opacity="0.8"/>
+        <text x="35" y="45" fill="white" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">X</text>
+        
+        <text x="27" y="85" fill="#94a3b8" font-family="sans-serif" font-size="11" text-anchor="middle">Unstructured Data</text>
+    </g>
+
+    <!-- Arrow 1 -->
+    <path d="M 125 140 L 175 140" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="4,4"/>
+
+    <!-- LangChain / Ingestion -->
+    <g transform="translate(185, 110)">
+        <rect width="80" height="60" rx="8" fill="url(#gradNode)" stroke="#a855f7" stroke-width="2"/>
+        <path d="M 20 30 C 30 10, 50 10, 60 30 C 50 50, 30 50, 20 30" fill="none" stroke="#a855f7" stroke-width="2"/>
+        <circle cx="40" cy="30" r="4" fill="#a855f7"/>
+        <text x="40" y="90" fill="#94a3b8" font-family="sans-serif" font-size="11" text-anchor="middle">LangChain Pipeline</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <path d="M 275 140 L 325 140" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="4,4"/>
+
+    <!-- Vector DB -->
+    <g transform="translate(335, 100)">
+        <rect width="70" height="80" rx="8" fill="url(#gradNode)" stroke="#a855f7" stroke-width="2"/>
+        <!-- Dots for vectors -->
+        <circle cx="20" cy="25" r="3" fill="#a855f7"/>
+        <circle cx="50" cy="30" r="3" fill="#a855f7"/>
+        <circle cx="35" cy="45" r="3" fill="#a855f7"/>
+        <circle cx="25" cy="60" r="3" fill="#a855f7"/>
+        <circle cx="55" cy="55" r="3" fill="#a855f7"/>
+        <path d="M 20 25 L 35 45 L 50 30" fill="none" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+        <path d="M 35 45 L 25 60 L 55 55" fill="none" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+        
+        <text x="35" y="100" fill="#94a3b8" font-family="sans-serif" font-size="11" text-anchor="middle">Vector Store</text>
+    </g>
+
+    <!-- Arrow 3 -->
+    <path d="M 415 140 L 465 140" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="4,4"/>
+
+    <!-- LLaMA Model Output -->
+    <g transform="translate(475, 110)">
+        <rect width="70" height="60" rx="8" fill="url(#gradRAG)"/>
+        <text x="35" y="30" fill="white" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">🦙</text>
+        <text x="35" y="45" fill="white" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">LLaMA</text>
+        <text x="35" y="90" fill="#a855f7" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">RAG Reply</text>
+    </g>
+
+    <text x="300" y="240" fill="#a855f7" font-family="sans-serif" font-size="11" opacity="0.8" text-anchor="middle">Privacy-Preserving Corporate Inference</text>
+</svg>

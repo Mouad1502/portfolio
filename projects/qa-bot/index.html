@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDoc AI — RAG-Powered Q&A Bot | Mouad Abbar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="app-header">
+        <div class="header-left">
+            <a href="../../index.html#projects" class="back-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                <span>Back to Portfolio</span>
+            </a>
+        </div>
+        <div class="header-center">
+            <div class="app-logo">
+                <div class="logo-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <span class="logo-text">AutoDoc <span class="accent">AI</span></span>
+            </div>
+            <span class="app-subtitle">RAG-Powered Q&A for Automotive Documentation</span>
+        </div>
+        <div class="header-right">
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <span>Model Active</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main App -->
+    <main class="app-main">
+        <!-- Left: RAG Pipeline Panel -->
+        <aside class="pipeline-panel" id="pipelinePanel">
+            <div class="panel-header">
+                <h3>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    RAG Pipeline
+                </h3>
+                <span class="panel-badge">Live</span>
+            </div>
+
+            <div class="pipeline-stages" id="pipelineStages">
+                <div class="pipeline-stage" id="stageIdle">
+                    <div class="stage-icon idle">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="stage-info">
+                        <span class="stage-title">Waiting for query...</span>
+                        <span class="stage-desc">Ask a question to activate the pipeline</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Retrieved Documents -->
+            <div class="retrieved-docs" id="retrievedDocs" style="display:none;">
+                <div class="docs-header">
+                    <h4>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        Retrieved Documents
+                    </h4>
+                    <span class="doc-count" id="docCount">0 chunks</span>
+                </div>
+                <div class="docs-list" id="docsList"></div>
+            </div>
+
+            <!-- Model Info -->
+            <div class="model-info">
+                <h4>Model Configuration</h4>
+                <div class="info-row"><span>Base Model</span><span class="info-val">DistilBERT</span></div>
+                <div class="info-row"><span>Fine-tuning</span><span class="info-val">10K Q&A pairs</span></div>
+                <div class="info-row"><span>Vector Store</span><span class="info-val">FAISS</span></div>
+                <div class="info-row"><span>Embeddings</span><span class="info-val">all-MiniLM-L6</span></div>
+                <div class="info-row"><span>Accuracy</span><span class="info-val accent">92.3%</span></div>
+                <div class="info-row"><span>Avg Latency</span><span class="info-val">~280ms</span></div>
+            </div>
+        </aside>
+
+        <!-- Center: Chat Interface -->
+        <section class="chat-section">
+            <div class="chat-messages" id="chatMessages">
+                <!-- Welcome message -->
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 0-4 4c0 2 2 3 2 6h4c0-3 2-4 2-6a4 4 0 0 0-4-4z"/><path d="M10 18h4"/><path d="M10 22h4"/></svg>
+                    </div>
+                    <div class="message-content">
+                        <div class="message-name">AutoDoc AI</div>
+                        <div class="message-text">
+                            Welcome! I'm the AutoDoc AI assistant, powered by <strong>Retrieval-Augmented Generation (RAG)</strong>. I can answer questions about automotive technical documentation, vehicle specifications, maintenance procedures, and parts catalogs.<br><br>
+                            Try asking a question or click one of the suggestions below!
+                        </div>
+                        <div class="message-meta">
+                            <span class="meta-badge">DistilBERT</span>
+                            <span class="meta-badge">FAISS</span>
+                            <span class="meta-badge">RAG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suggested Questions -->
+            <div class="suggestions" id="suggestions">
+                <div class="suggestion-label">Suggested Questions</div>
+                <div class="suggestion-chips">
+                    <button class="suggestion-chip" data-q="What is the recommended oil change interval for the Peugeot 3008?">🔧 Oil change interval — Peugeot 3008</button>
+                    <button class="suggestion-chip" data-q="What are the brake pad specifications for the Citroën C5 Aircross?">🛞 Brake pad specs — Citroën C5</button>
+                    <button class="suggestion-chip" data-q="How does the hybrid battery system work in the Opel Grandland?">⚡ Hybrid battery — Opel Grandland</button>
+                    <button class="suggestion-chip" data-q="What is the towing capacity of the Fiat Ducato?">🚛 Towing capacity — Fiat Ducato</button>
+                    <button class="suggestion-chip" data-q="What diagnostic codes indicate a DPF issue on the Jeep Compass?">🔍 DPF diagnostics — Jeep Compass</button>
+                    <button class="suggestion-chip" data-q="What are the torque specs for the 1.5 BlueHDi engine?">⚙️ Torque specs — 1.5 BlueHDi</button>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="chatInput" placeholder="Ask about vehicle specs, maintenance, or diagnostics..." autocomplete="off">
+                    <button class="send-btn" id="sendBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </div>
+                <span class="input-hint">Powered by DistilBERT + FAISS Vector Search • Fine-tuned on 10K+ automotive Q&A pairs</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
